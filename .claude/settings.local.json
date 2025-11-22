@@ -1,0 +1,40 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(docker run:*)",
+      "Bash(timeout /t 15 /nobreak)",
+      "Bash(nul)",
+      "Bash(docker logs:*)",
+      "Bash(docker exec:*)",
+      "Bash(dir:*)",
+      "Bash(find:*)",
+      "Bash(docker inspect:*)",
+      "Bash(npm run test:db:*)",
+      "Bash(docker port:*)",
+      "Bash(cat:*)",
+      "Bash(docker restart:*)",
+      "Bash(timeout /t 5 /nobreak)",
+      "Bash(docker stop:*)",
+      "Bash(netstat:*)",
+      "Bash(findstr:*)",
+      "Bash(tasklist //FI \"PID eq 22488\" //FO LIST)",
+      "Bash(tasklist:*)",
+      "Bash(net stop:*)",
+      "Bash(docker rm:*)",
+      "Bash(npm run dev:*)",
+      "Bash(docker ps:*)",
+      "Bash(npm run build:*)",
+      "Bash(taskkill:*)",
+      "Bash(timeout /t 2 /nobreak)",
+      "Bash(ping:*)",
+      "Bash(del /F \"C:\\Users\\rcgarcia.DEGFER\\OneDrive - RIPLEN S.A\\MASTER\\EJERCICIOS\\MCP\\web\\.next\\dev\\lock\" 2)",
+      "Bash(powershell:*)",
+      "Bash(curl:*)",
+      "Bash(Select-String \"Toggle query mode\")",
+      "Bash(del /F \"C:\\Users\\rcgarcia.DEGFER\\OneDrive - RIPLEN S.A\\MASTER\\EJERCICIOS\\MCP\\test-sql-query.ps1\" 2)",
+      "Bash(del /F \"C:\\Users\\rcgarcia.DEGFER\\OneDrive - RIPLEN S.A\\MASTER\\EJERCICIOS\\MCP\\test-natural-query.ps1\" 2)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
