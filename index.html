@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>⚡ Calculadora Mágica de Hogwarts ⚡</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>⚡</text></svg>">
+</head>
+<body>
+    <div class="calculator-container">
+        <div class="calculator">
+            <!-- Display -->
+            <div class="display-section">
+                <div class="memory-indicator" id="memoryIndicator"></div>
+                <input type="text" class="display" id="display" value="0">
+                <div class="expression" id="expression"></div>
+            </div>
+
+            <!-- Memory and Special Functions -->
+            <div class="button-row">
+                <button class="btn btn-memory" onclick="calculator.memoryClear()">MC</button>
+                <button class="btn btn-memory" onclick="calculator.memoryRecall()">MR</button>
+                <button class="btn btn-memory" onclick="calculator.memoryAdd()">M+</button>
+                <button class="btn btn-memory" onclick="calculator.memorySubtract()">M-</button>
+                <button class="btn btn-clear" onclick="calculator.clear()">C</button>
+            </div>
+
+            <!-- Scientific Functions Row 1 -->
+            <div class="button-row">
+                <button class="btn btn-function" onclick="calculator.scientificOperation('sin')">sin</button>
+                <button class="btn btn-function" onclick="calculator.scientificOperation('cos')">cos</button>
+                <button class="btn btn-function" onclick="calculator.scientificOperation('tan')">tan</button>
+                <button class="btn btn-function" onclick="calculator.scientificOperation('log')">log</button>
+                <button class="btn btn-function" onclick="calculator.scientificOperation('ln')">ln</button>
+            </div>
+
+            <!-- Scientific Functions Row 2 -->
+            <div class="button-row">
+                <button class="btn btn-function" onclick="calculator.scientificOperation('sqrt')">√</button>
+                <button class="btn btn-function" onclick="calculator.scientificOperation('square')">x²</button>
+                <button class="btn btn-function" onclick="calculator.scientificOperation('power')">x^y</button>
+                <button class="btn btn-operator" onclick="calculator.inputOperator('(')">(</button>
+                <button class="btn btn-operator" onclick="calculator.inputOperator(')')">)</button>
+            </div>
+
+            <!-- Number Pad and Operations -->
+            <div class="button-row">
+                <button class="btn btn-number" onclick="calculator.inputNumber('7')">7</button>
+                <button class="btn btn-number" onclick="calculator.inputNumber('8')">8</button>
+                <button class="btn btn-number" onclick="calculator.inputNumber('9')">9</button>
+                <button class="btn btn-operator" onclick="calculator.inputOperator('/')">÷</button>
+                <button class="btn btn-clear" onclick="calculator.backspace()">⌫</button>
+            </div>
+
+            <div class="button-row">
+                <button class="btn btn-number" onclick="calculator.inputNumber('4')">4</button>
+                <button class="btn btn-number" onclick="calculator.inputNumber('5')">5</button>
+                <button class="btn btn-number" onclick="calculator.inputNumber('6')">6</button>
+                <button class="btn btn-operator" onclick="calculator.inputOperator('*')">×</button>
+                <button class="btn btn-function" onclick="calculator.scientificOperation('factorial')">n!</button>
+            </div>
+
+            <div class="button-row">
+                <button class="btn btn-number" onclick="calculator.inputNumber('1')">1</button>
+                <button class="btn btn-number" onclick="calculator.inputNumber('2')">2</button>
+                <button class="btn btn-number" onclick="calculator.inputNumber('3')">3</button>
+                <button class="btn btn-operator" onclick="calculator.inputOperator('-')">-</button>
+                <button class="btn btn-function" onclick="calculator.scientificOperation('reciprocal')">1/x</button>
+            </div>
+
+            <div class="button-row">
+                <button class="btn btn-number" onclick="calculator.inputNumber('0')">0</button>
+                <button class="btn btn-number" onclick="calculator.inputNumber('.')">.</button>
+                <button class="btn btn-function" onclick="calculator.toggleSign()">±</button>
+                <button class="btn btn-operator" onclick="calculator.inputOperator('+')">+</button>
+                <button class="btn btn-equals" onclick="calculator.calculate()">=</button>
+            </div>
+        </div>
+
+        <!-- History Panel -->
+        <div class="history-panel">
+            <div class="history-header">
+                <h3>📜 Pergamino de Hechizos 📜</h3>
+                <button class="btn-clear-history" onclick="calculator.clearHistory()">Obliviate</button>
+            </div>
+            <div class="history-list" id="historyList">
+                <p class="no-history">Aún no has lanzado ningún hechizo matemático...</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="calculator.js"></script>
+</body>
+</html>
