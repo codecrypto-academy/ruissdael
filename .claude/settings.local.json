@@ -1,0 +1,35 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(psql:*)",
+      "Bash(node list-tables.js:*)",
+      "Bash(npm install:*)",
+      "Bash(netstat:*)",
+      "Bash(findstr:*)",
+      "Bash(tasklist:*)",
+      "Bash(cmd //c \"tasklist | findstr postgres\")",
+      "Bash(docker --version:*)",
+      "Bash(where:*)",
+      "Bash(choco --version:*)",
+      "Bash(choco install:*)",
+      "Bash(cmd //c \"where psql\")",
+      "Bash(docker-compose up:*)",
+      "Bash(timeout 10 cmd /c \"ping -n 6 127.0.0.1 > nul\" 2)",
+      "Bash(nul)",
+      "Bash(docker logs:*)",
+      "Bash(docker exec:*)",
+      "Bash(npm run dev:*)",
+      "Bash(timeout 5 cmd /c \"ping -n 6 127.0.0.1 > nul\" 2)",
+      "Bash(timeout:*)",
+      "Bash(taskkill:*)",
+      "Bash(if exist \".next\\dev\\lock\" del /F \".next\\dev\\lock\")",
+      "Bash(docker-compose down:*)",
+      "Bash(curl:*)",
+      "Bash(if exist \".next\" rmdir /s /q .next)",
+      "Bash(if exist \"node_modules/.cache\" rmdir /s /q node_modules.cache)",
+      "Bash(powershell -Command:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
